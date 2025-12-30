@@ -7644,7 +7644,7 @@ class Mpdf implements \Psr\Log\LoggerAwareInterface
 				$this->divheight = 0;
 				$this->textvar = 0x00; // mPDF 5.7.1
 
-				$this->Cell($w, $h, $dots, 0, 0, 'C', 0, '', 0, 0, 0, 'T', 0, false, false, 0, $objattr['lineBox']); // mPDF 6 DOTTAB
+				$this->Cell($w, $h, $dots, 0, 0, 'C', 0, '', 0, 0, 0, 'T', 0, false, false, 0, $objattr['lineBox'] ?? false); // mPDF 6 DOTTAB
 				$this->spanborddet = $save_sbd;
 				$this->textvar = $save_textvar; // mPDF 5.7.1
 				$this->divheight = $save_dh;
