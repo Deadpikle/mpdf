@@ -1,3 +1,5 @@
 vendor/*
 tests/Mpdf/tmp/*
 composer.lock
+.DS_Store
+*.DS_Store
