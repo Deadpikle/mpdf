@@ -7615,10 +7615,17 @@ class Mpdf implements \Psr\Log\LoggerAwareInterface
 				if (isset($objattr['fontfamily'])) {
 					$this->SetFont($objattr['fontfamily'], '', $objattr['fontsize']);
 				}
+				$char = '.';
+				if (isset($objattr['char']) && 
+					$objattr['char'] !== '' && 
+					$objattr['char'] !== ' ' &&
+					strlen($objattr['char']) === 1) {
+					$char = $objattr['char'];
+				}
 				$sp = $this->GetStringWidth(' ');
-				$nb = floor(($w - 2 * $sp) / $this->GetStringWidth('.'));
+				$nb = floor(($w - 2 * $sp) / $this->GetStringWidth($char));
 				if ($nb > 0) {
-					$dots = ' ' . str_repeat('.', $nb) . ' ';
+					$dots = ' ' . str_repeat($char, $nb) . ' ';
 				} else {
 					$dots = ' ';
 				}
