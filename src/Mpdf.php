@@ -7624,7 +7624,7 @@ class Mpdf implements \Psr\Log\LoggerAwareInterface
 				}
 				$sp = $this->GetStringWidth(' ');
 				$useMaxWidth = $objattr['usemaxwidth'];
-				$wDiff = $useMaxWidth ? 0 : -2;
+				$wDiff = $useMaxWidth ? 0 : 2;
 				$singleSpace = $useMaxWidth ? '' : ' ';
 				$nb = floor(($w - $wDiff * $sp) / $this->GetStringWidth($char));
 				if ($nb > 0) {
