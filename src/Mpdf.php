@@ -7623,9 +7623,12 @@ class Mpdf implements \Psr\Log\LoggerAwareInterface
 					$char = $objattr['char'];
 				}
 				$sp = $this->GetStringWidth(' ');
-				$nb = floor(($w - 2 * $sp) / $this->GetStringWidth($char));
+				$useMaxWidth = $objattr['usemaxwidth'];
+				$wDiff = $useMaxWidth ? 0 : -2;
+				$singleSpace = $useMaxWidth ? '' : ' ';
+				$nb = floor(($w - $wDiff * $sp) / $this->GetStringWidth($char));
 				if ($nb > 0) {
-					$dots = ' ' . str_repeat($char, $nb) . ' ';
+					$dots = $singleSpace . str_repeat($char, $nb) . $singleSpace;
 				} else {
 					$dots = ' ';
 				}

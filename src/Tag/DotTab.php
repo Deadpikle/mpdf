@@ -47,6 +47,8 @@ class DotTab extends Tag
 
 		$objattr['fontfamily'] = $this->mpdf->FontFamily;
 		$objattr['fontsize'] = $this->mpdf->FontSizePt;
+		$objattr['usemaxwidth'] = isset($attr['MAXWIDTH']) && 
+			($attr['MAXWIDTH'] === 'true' || $attr['MAXWIDTH'] === 1 || $attr['MAXWIDTH'] === '1');
 
 		$e = Mpdf::OBJECT_IDENTIFIER . "type=dottab,objattr=" . serialize($objattr) . Mpdf::OBJECT_IDENTIFIER;
 		/* -- TABLES -- */
