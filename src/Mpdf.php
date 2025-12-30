@@ -15979,7 +15979,11 @@ class Mpdf implements \Psr\Log\LoggerAwareInterface
 		if (isset($this->spanbgcolorarray) && $this->spanbgcolorarray) {
 			$arr[10] = $this->spanbgcolorarray;
 		}
-		$arr[11] = $this->currentfontsize;
+		if ($this->currentfontsize === '') {
+			$arr[11] = $this->default_font_size;
+		} else {
+			$arr[11] = $this->currentfontsize;
+		}
 		if (isset($this->ReqFontStyle) && $this->ReqFontStyle) {
 			$arr[12] = $this->ReqFontStyle;
 		}
