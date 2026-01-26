@@ -12,6 +12,7 @@ class DotTab extends Tag
 		$objattr = [];
 		$objattr['type'] = 'dottab';
 		$objattr['char'] = $attr['CHAR'] ?? '.';
+		$objattr['extra_char_num'] = $attr['EXTRA_CHAR_NUM'] ?? 0;
 		$dots = str_repeat($objattr['char'], 3) . '  '; // minimum number of dots
 		$objattr['width'] = $this->mpdf->GetStringWidth($dots);
 		$objattr['margin_top'] = 0;
