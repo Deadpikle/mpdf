@@ -267,7 +267,7 @@ parameters:
 		-
 			message: '#^Binary operation "\*" between string and 100 results in an error\.$#'
 			identifier: binaryOp.invalid
-			count: 4
+			count: 1
 			path: src/Mpdf.php
 
 		-
@@ -316,6 +316,12 @@ parameters:
 			message: '#^Call to sprintf contains 0 placeholders, 1 value given\.$#'
 			identifier: argument.sprintf
 			count: 1
+			path: src/Mpdf.php
+
+		-
+			message: '#^Comparison operation "\!\=" between \*NEVER\* and 2 results in an error\.$#'
+			identifier: notEqual.invalid
+			count: 2
 			path: src/Mpdf.php
 
 		-
@@ -382,18 +388,6 @@ parameters:
 			message: '#^Variable \$adv might not be defined\.$#'
 			identifier: variable.undefined
 			count: 2
-			path: src/Mpdf.php
-
-		-
-			message: '#^Variable \$b2 might not be defined\.$#'
-			identifier: variable.undefined
-			count: 4
-			path: src/Mpdf.php
-
-		-
-			message: '#^Variable \$bb might not be defined\.$#'
-			identifier: variable.undefined
-			count: 1
 			path: src/Mpdf.php
 
 		-
@@ -619,12 +613,6 @@ parameters:
 			path: src/Mpdf.php
 
 		-
-			message: '#^Variable \$leveladj might not be defined\.$#'
-			identifier: variable.undefined
-			count: 4
-			path: src/Mpdf.php
-
-		-
 			message: '#^Variable \$llm might not be defined\.$#'
 			identifier: variable.undefined
 			count: 2
@@ -763,12 +751,6 @@ parameters:
 			path: src/Mpdf.php
 
 		-
-			message: '#^Variable \$t might not be defined\.$#'
-			identifier: variable.undefined
-			count: 1
-			path: src/Mpdf.php
-
-		-
 			message: '#^Variable \$texto might not be defined\.$#'
 			identifier: variable.undefined
 			count: 9
@@ -868,24 +850,6 @@ parameters:
 			message: '#^Array has 2 duplicate keys with value ''rphf'' \(''rphf'', ''rphf''\)\.$#'
 			identifier: array.duplicateKey
 			count: 1
-			path: src/Otl.php
-
-		-
-			message: '#^Offset int on array\{\} in isset\(\) does not exist\.$#'
-			identifier: isset.offset
-			count: 1
-			path: src/Otl.php
-
-		-
-			message: '#^Offset int\<0, max\> on array\{\} in isset\(\) does not exist\.$#'
-			identifier: isset.offset
-			count: 1
-			path: src/Otl.php
-
-		-
-			message: '#^Offset int\<1, max\> on array\{\} in isset\(\) does not exist\.$#'
-			identifier: isset.offset
-			count: 2
 			path: src/Otl.php
 
 		-
@@ -1177,12 +1141,6 @@ parameters:
 			path: src/TTFontFile.php
 
 		-
-			message: '#^Variable \$up might not be defined\.$#'
-			identifier: variable.undefined
-			count: 3
-			path: src/TTFontFile.php
-
-		-
 			message: '#^Binary operation "&" between '''' and 1 results in an error\.$#'
 			identifier: binaryOp.invalid
 			count: 1
@@ -1229,6 +1187,12 @@ parameters:
 			identifier: variable.undefined
 			count: 1
 			path: src/Tag/BlockTag.php
+
+		-
+			message: '#^Comparison operation "\>" between \*NEVER\* and \(float\|int\) results in an error\.$#'
+			identifier: greater.invalid
+			count: 1
+			path: src/Tag/Table.php
 
 		-
 			message: '#^Variable \$added_page might not be defined\.$#'
@@ -1360,24 +1324,6 @@ parameters:
 			message: '#^PHPDoc tag @throws has invalid value \(\\Kdyby\\StrictObjects\\\\Mpdf\\MpdfException\)\: Unexpected token "\\\\\\\\Mpdf\\\\MpdfException", expected TOKEN_HORIZONTAL_WS at offset 74 on line 3$#'
 			identifier: phpDoc.parseError
 			count: 2
-			path: src/Writer/FontWriter.php
-
-		-
-			message: '#^Variable \$codeToGlyph might not be defined\.$#'
-			identifier: variable.undefined
-			count: 1
-			path: src/Writer/FontWriter.php
-
-		-
-			message: '#^Variable \$fontstream might not be defined\.$#'
-			identifier: variable.undefined
-			count: 2
-			path: src/Writer/FontWriter.php
-
-		-
-			message: '#^Variable \$ttfontsize might not be defined\.$#'
-			identifier: variable.undefined
-			count: 1
 			path: src/Writer/FontWriter.php
 
 		-
